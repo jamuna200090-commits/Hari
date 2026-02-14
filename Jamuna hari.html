@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Valentine's Day ❤️</title>
+
+  <style>
+    body {
+      background: pink;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      text-align: center;
+      padding-top: 100px;
+      cursor: pointer;
+    }
+
+    h1 {
+      color: red;
+      font-size: 3em;
+    }
+
+    .heart {
+      font-size: 5em;
+      animation: pulse 1s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+
+    .tap {
+      font-size: 1.2em;
+      color: #800040;
+      margin-bottom: 20px;
+    }
+
+    .love {
+      font-size: 1.5em;
+      color: #b30059;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body onclick="playMusic()">
+
+  <p class="tap">💖 Tap anywhere to play music 💖</p>
+
+  <!-- 🎵 Background Music -->
+  <audio id="bgMusic" loop>
+    <source src="unna-vida.mp3.mp3" type="audio/mpeg">
+  </audio>
+
+  <h1>Happy Valentine's Day!</h1>
+  <div class="heart">❤️</div>
+
+  <p>Always Jamuna's Hari,</p>
+  <p>Sending you a massive hug across the miles.</p>
+  <p>Forever yours 💕</p>
+
+  <div class="love">I Love You Rowdy Purusa 💋</div>
+
+  <script>
+    function playMusic() {
+      const music = document.getElementById("bgMusic");
+      music.play();
+    }
+  </script>
+
+</body>
+</html>
